@@ -1,0 +1,45 @@
+# Node / Next.js
+node_modules/
+.next/
+dist/
+out/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.env.local
+.env.development
+.env.production
+
+# Databases / data volumes
+*.db
+*.sqlite3
+redis-data/
+postgres-data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+
+# Keep migrations (do NOT ignore alembic versions)
+!backend/alembic/versions/
